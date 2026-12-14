@@ -1,11 +1,1 @@
-{
-  "packageId": "com.leaf.reader",
-  "versionName": "1.0.18",
-  "versionCode": 19,
-  "apkUrl": "https://github.com/locodafux/leaf-android-releases/releases/download/latest/app-release.apk",
-  "notes": [
-    "Browse your library, downloads and settings with labeled tabs and Ant Design icons.",
-    "Import your first EPUB from the library, or resume a book from its reading card.",
-    "See selected reading preferences and distinguish saved downloads from failed ones at a glance."
-  ]
-}
+{"packageId":"com.leaf.reader","versionName":"1.0.20","versionCode":21,"apkUrl":"https://github.com/locodafux/leaf-android-releases/releases/download/latest/app-release.apk","notes":["Chopter downloads continue in the background with notification progress and pause controls. Resume from the last saved paragraph.","See the active book, chapter, and progress at the top of Downloads.","Getparagraph-specific download errors and automatic retries for temporary service or connection failures.","Keep reader playback controls visible on narrow screens."]}
