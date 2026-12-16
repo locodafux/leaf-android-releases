@@ -1,13 +1,11 @@
 {
   "packageId": "com.leaf.reader",
-  "versionName": "1.0.21",
-  "versionCode": 22,
+  "versionName": "1.0.22",
+  "versionCode": 23,
   "apkUrl": "https://github.com/locodafux/leaf-android-releases/releases/download/latest/app-release.apk",
   "notes": [
-    "Fix an Android startup crash introduced by release code shrinking.",
-    "Keep chapter downloads running in the background with notification progress and pause controls. Resume in Leaf from the last saved paragraph.",
-    "See the active book, chapter, and progress at the top of Downloads.",
-    "Get paragraph-specific download errors and automatic retries for temporary service or connection failures.",
-    "Keep reader playback controls visible on narrow screens."
+    "Keep queued chapter downloads running in the background until all requested chapters finish.",
+    "Resume after temporary network or speech-service errors from the last completed paragraph.",
+    "Preserve completion status so downloaded chapters appear as saved in Leaf."
   ]
 }
